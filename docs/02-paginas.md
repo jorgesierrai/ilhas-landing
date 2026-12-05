@@ -373,7 +373,7 @@ cada curso como índice, y todo lo de lectura larga cerrado.
 1. **Entrada.** El kicker es el título del archivo; el `<h1>`, la frase en
    negritas («Finanzas + IA: de reportes a decisiones.»), con la mitad después
    de los dos puntos en degradado; debajo, su frase y los dos números del
-   encabezado («8 cursos · 92 lecciones»). Nada más: las frases de
+   encabezado («8 cursos · 88 lecciones»). Nada más: las frases de
    introducción del archivo ya no se pintan. **Sin botones** (ver «CTA y
    medición»).
 2. **Índice fijo.** Chips pegados bajo el header (`position: sticky`), con scroll
