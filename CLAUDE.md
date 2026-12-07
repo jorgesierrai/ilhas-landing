@@ -40,7 +40,7 @@ Aparte del hub vive también **`/temario`** (16 oct 2026): el temario completo d
 
 ## Estado del repositorio
 
-*Actualizado: 5 dic 2026 (`/temario`: Análisis de datos y los dos bonos en su versión final, rama `temario-datos-bonos`, sin subir).*
+*Actualizado: 7 dic 2026 (`/temario`: Análisis de datos y los dos bonos en su versión final, rama `temario-datos-bonos`, en el PR #35, sin mergear).*
 
 > **Este bloque se actualiza en cada iteración, no al final.** Es lo primero que
 > lee una sesión nueva; si miente, la sesión construye sobre una foto vieja. Lo
@@ -64,7 +64,7 @@ Aparte del hub vive también **`/temario`** (16 oct 2026): el temario completo d
 > necesita. Reconstruir un `<style>` desde la referencia las borra en silencio.
 
 - **temario: Análisis de datos y los dos bonos en su versión final** (5 dic
-  2026, rama `temario-datos-bonos`, **sin subir**). Jorge pegó en el chat la
+  2026, rama `temario-datos-bonos`, **PR #35**, subido el 7 dic, sin mergear). Jorge pegó en el chat la
   versión final de los tres; no hay archivo de origen en el disco. Análisis
   de datos pasa de 9 a **8 lecciones**: sale la 1.2 «Cómo se mide bien», la
   2.2 ahora es «Tu base en Airtable», y la 1.1 y la 3.2 vuelven a cambiar de
@@ -109,7 +109,7 @@ Aparte del hub vive también **`/temario`** (16 oct 2026): el temario completo d
   siguiente rama sale de `main`. ⚠️ Se publicó con las frases del temario que
   no cuadran (ver «Lo que sigue abierto»): se arreglan en el doc maestro y se
   reexporta, no en el código.
-- **Ya no queda ningún PR abierto.** El **#27 · `webinar-redirect-diagonal`**
+- **El único PR abierto es el #35** (`temario-datos-bonos`, 7 dic 2026). El **#27 · `webinar-redirect-diagonal`**
   entró a `main` el 16 oct 2026: el `source` del redirect pasó a
   `/webinar{/}?`. **Verificado en producción ese día:** `/webinar` y
   `/webinar/` responden 307 a `eventos.ilhas.ai/registro` —la lista de espera
