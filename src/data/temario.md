@@ -2,9 +2,9 @@
 
 Oct 16, 2026 · @Jorge
 
-**Finanzas + IA: de reportes a decisiones.** Siete cursos para leer los números de una empresa con criterio y montar un sistema con IA que te entregue tu visibilidad del dinero en minutos, no en días.
+**Finanzas + IA: de reportes a decisiones.** Ocho cursos para leer los números de una empresa con criterio y montar un sistema con IA que te entregue tu visibilidad del dinero en minutos, no en días.
 
-**8 cursos · 92 lecciones.** Los niveles avanzados de IA de 0 a 100 los ves después, a tu ritmo.
+**8 cursos · 88 lecciones.** Los niveles avanzados de IA de 0 a 100 los ves después, a tu ritmo.
 
 Todo se trabaja primero con un caso práctico y luego con los números de tu empresa. Cada lección deja un entregable. Imparten Jorge Sierra y el Ing. José Jorge Sierra Herrera.
 
@@ -18,9 +18,9 @@ Todo con acompañamiento por parte de los Jorges
 | Bootcamp Ilhas | ¿Cómo armo un sistema que resuelva una necesidad con resultados? Enfocado al Motor Financiero Automático | Tu sistema financiero con IA corriendo cada mes, medido con 3 números | 13 |
 | IA de 0 a 100 | ¿Cómo uso la IA, de la primera pregunta a construir? | Claude montado para tu trabajo: Proyectos, conectores, tareas que corren solas y skills. Y tu primer motor corriendo en Claude Code | 24 |
 | IA para Construir Nivel Experto | ¿Cómo meto a Claude en mis propios sistemas y armo algo que aguante? | Tu sistema con la API: la IA pregunta y el código calcula, con su examen, sus barandales y su registro, corriendo solo | 5 |
-| Análisis de datos y presentación | ¿Qué mido del negocio y por qué y cómo lo enseño? | Tus KPIs, tu base de datos ordenada y tu tablero | 9 |
+| Análisis de datos y presentación | ¿Qué mido del negocio y por qué y cómo lo enseño? | Tus KPIs, tu base de datos ordenada y tu tablero | 8 |
 | Playbook de Decisiones y biblioteca de prompts y agentes | ¿Qué estrategias financieras me sirven en cada situación que tengo? ¿Qué le pido exactamente a la IA para hacerlo más fácil? | Más de 120 prompts y agentes probados, cada uno con su comprobación | 1 video + fichas |
-| Bono · Reporte en minutos | ¿Cómo entrego mis reportes en minutos? | Tu reporte del mes llegando solo, por enlace, correo o WhatsApp | 6 |
+| Bono · Reportes y Automatizaciones | ¿Cómo entrego mis reportes en minutos? | Tu reporte del mes llegando solo, por enlace o por correo | 3 |
 | Bono · Tu herramienta correcta | ¿Qué herramienta uso y qué subo? | Qué IA usar en cada tarea y qué no subir | 3 |
 
 ## Al terminar, tienes
@@ -31,7 +31,7 @@ Todo con acompañamiento por parte de los Jorges
 - El Método I·L·H·A·S, para repetirlo en cualquier otro proceso de tu empresa, o inclusive temas personales.
 - Claude a fondo: Proyectos, conectores, tareas que corren solas, skills, plugins, Claude Code y la API.
 - Tus KPIs definidos, tu base de datos ordenada y tu tablero montado.
-- Tu reporte del mes en minutos, por enlace, correo o WhatsApp.
+- Tu reporte del mes en minutos, por enlace o por correo.
 - El criterio para decidir cuánto revisar lo que hace la IA, y cómo comprobar que tiene razón antes de decidir.
 
 ## Cómo se trabaja
@@ -323,65 +323,56 @@ Con Claude Code, la IA trabaja dentro de una carpeta con permisos claros y revis
 
 ## 5. Análisis de datos y presentación
 
-**9 lecciones · sin Python ni SQL.** Cómo escoger qué medir, armar tu propia base de datos, analizarla y montar tu tablero tipo Power BI con lo que ya tienes. No te damos un dashboard hecho: te enseñamos a armar el tuyo.
+**8 lecciones · sin Python ni SQL.** Cómo escoger qué medir, armar tu propia base de datos, analizarla y montar tu tablero tipo Power BI con lo que ya tienes. No te damos un dashboard hecho: te enseñamos a armar el tuyo.
 
 **Cómo trabajas.** Todo lo haces primero con la base de ventas del caso, por día, ruta, cliente y producto, y después con tus datos.
 
-**Al terminar tienes:** tu diccionario de indicadores, tu base de datos ordenada, tu tablero montado y una página para el dueño.
+**Al terminar tienes:** tus KPIs, tu base de datos ordenada, tu tablero montado y una página para el dueño.
 
 ### Módulo 1 · Qué medir
 
-- **1.1 Resultado, palanca y vanidad** — La utilidad y la caja no se mueven directo: se mueven con indicadores que puedes empujar cada semana, como los días de cobranza, el margen bruto o la merma. Los cuatro tipos de medida de David Parmenter, los indicadores que se adelantan y los que llegan tarde, las métricas de vanidad y la ley de Goodhart.
+- **1.1 Cuáles son tus KPIs de verdad** — El resultado (la utilidad y la caja) contra las palancas que sí mueves cada semana: días de cobranza, margen bruto, inventario, merma y ventas por ruta. Los cuatro tipos de medida de David Parmenter, para quien los KPIs son pocos, frecuentes y no financieros. Los indicadores que se adelantan y los que llegan tarde. Las métricas de vanidad, números que se ven bien y no mueven nada, y la ley de Goodhart: cuando una medida se vuelve meta, deja de medir bien. El filtro de Ilhas: ¿qué objetivo mueve? ¿Mejora el tiempo, la calidad o el gasto? Si no, es vanidad.
   - Te llevas: tu árbol de indicadores, de la utilidad y la caja a lo que mueves cada semana.
-- **1.2 Cómo se mide bien** — La ficha de cada indicador: definición, fórmula, fuente, frecuencia, dueño, meta y semáforo. La línea base antes de mover nada, la mediana cuando hay casos raros y el número que no debe subir.
-  - Te llevas: tu diccionario de 10 indicadores.
 
 ### Módulo 2 · Tu base de datos
 
-- **2.1 Cómo se ordena** — Una tabla de movimientos, donde cada renglón es una venta, un pago o un asiento, y sus catálogos de clientes, productos, rutas y cuentas. Las tres reglas del dato ordenado, las llaves, las fechas y el diccionario de datos.
-  - Te llevas: tu base armada, con movimientos y catálogos.
-- **2.2 Qué no hacer** — Por qué tu Excel se rompe cada mes: celdas combinadas, colores con significado, totales entre los datos, fechas como texto y un archivo por mes. En una revisión de auditorías, 94% de las hojas de cálculo tenía errores. Limpiar con IA y comprobar filas y sumas.
-  - Te llevas: tu archivo revisado con el semáforo, y lo que corregiste.
+- **2.1 Cómo se ordena** — Una tabla donde cada renglón es algo que pasó en el negocio (un pedido, una entrega, una visita) y tablas aparte para clientes, productos y rutas. Las tres reglas: cada columna es una sola cosa, cada renglón es un solo registro y cada tabla habla de un solo tipo de cosa. Las llaves que unen las tablas, las fechas guardadas como fecha y el diccionario de datos: qué significa cada columna.
+  - Te llevas: tu base armada y su diccionario de datos.
+- **2.2 Tu base en Airtable** — Qué es Airtable y en qué se diferencia de un Excel: cada campo tiene su tipo (fecha, número, opción, archivo) y las tablas se ligan entre sí. Por qué importa: una sola base para todo el equipo, en lugar de un archivo por mes y fórmulas que se rompen. Cómo armarla con tablas, campos y registros ligados, cada pedido con su cliente y su producto, y cómo subir el Excel que ya tienes. Vistas para consultar y formularios para capturar sin tocar la base.
 
 ### Módulo 3 · Analiza
 
-- **3.1 Las cinco preguntas a cualquier dato** — Cuánto, contra qué, quién pesa, hacia dónde y por qué: precio, volumen o mezcla. Con tablas dinámicas y segmentaciones, en Excel o en Sheets.
+- **3.1 Las cinco preguntas a cualquier dato** — Cuánto, contra qué, quién pesa, hacia dónde y por qué. Si las ventas cambiaron por el precio, por el volumen o por la mezcla de productos. Tablas dinámicas y segmentaciones, en Excel o en Sheets.
   - Te llevas: las cinco preguntas contestadas con tus datos.
-- **3.2 Analizar con IA sin el error bonito** — La IA analiza y la hoja calcula. Tres comprobaciones fijas: el total cuadra, las filas que entraron son las que salieron y cada cifra dice de dónde salió. Cómo encontrar lo raro: valores atípicos, saltos y huecos.
+- **3.2 Analizar con IA y comprobarlo** — La IA analiza y las cuentas las hace la hoja. Tres comprobaciones: el total cuadra, las filas que entran son las que salen y cada cifra dice de dónde salió. Cómo encontrar lo raro: valores atípicos, saltos y huecos.
   - Te llevas: un análisis tuyo hecho con IA y comprobado.
 
 ### Módulo 4 · Tu tablero tipo Power BI
 
-- **4.1 Diseña antes de construir** — Qué va en la pantalla y en qué orden: arriba, 4 o 5 cifras con su comparación; en medio, la tendencia contra la meta; abajo, la estructura.
+- **4.1 Diseña antes de construir** — Qué es un tablero: lo más importante, en una sola pantalla (la definición es de Stephen Few). El orden de la pantalla: arriba, 4 o 5 cifras con su comparación; en medio, la tendencia contra la meta; abajo, el desglose por ruta, por cliente o por producto. Lo real, el plan y el año anterior siempre con el mismo formato, como pide la notación IBCS. Pensar en quién lo va a leer y qué tiene que decidir (Cole Nussbaumer Knaflic), y quitar lo que estorba.
   - Te llevas: el boceto de tu tablero.
-- **4.2 Móntalo con lo que tienes** — Tres rutas: Excel; Google Sheets con Data Studio o Airtable, que se actualiza solo y se comparte con un enlace; o un tablero HTML que te arma la IA. Cuándo sí conviene Power BI. ¡Dudas de Supabase!
+- **4.2 Móntalo con lo que tienes** — Tres caminos: Excel; un tablero en Airtable con la base del módulo 2; o un tablero HTML que te arma la IA. Cuándo sí conviene Power BI.
   - Te llevas: tu tablero montado.
 
 ### Módulo 5 · Preséntalo
 
-- **5.1 Del tablero a la decisión** — La conclusión primero, con la pirámide de Minto. Una página con qué pasó, por qué y qué hacemos.
+- **5.1 Del tablero a la decisión** — La conclusión primero: la pirámide de Barbara Minto. Una página para el dueño: qué pasó, por qué pasó y qué hacemos, con un responsable y una fecha para cada acción. Lo mismo en 3 láminas.
   - Te llevas: tu página y 3 láminas para el dueño.
 
 ## 6. Bonos
 
-### Reporte en minutos
+### Reportes y Automatizaciones
 
-**6 lecciones.** Tu reporte completo en minutos, no en días. Lo armas una vez sobre tus propios números y se actualiza solo. Todo se hace con Claude, sin terminal; Claude Code solo si lo quieres mandar por WhatsApp.
+**3 lecciones.** Tu reporte completo en minutos, no en días. Lo armas una vez sobre tus propios números y se actualiza solo. Todo se hace con Claude, sin terminal.
 
 **Al terminar tienes:** tu skill de reporte guardado y tu reporte llegando solo.
 
-- **R.0 El reporte que sí se lee bien** — De dónde viene la data, no importa que hasta mano haya información queda muy bien hecho y organizado para crear el reporte.
-  - Te llevas: tus números del último mes, listos para la primera entrega.
-- **R.1 Entrega 1: presentable** — Claude convierte tus números en Excel en un reporte en PDF, Excel o PowerPoint.
-  - Te llevas: tu reporte del mes.
-- **R.2 Entrega 2: compartida** — Un enlace que el dueño abre sin instalar nada ni crear cuentas: un PDF o una hoja en Drive. Un archivo por mes, con nombre fijo.
+- **R.1 Tu reporte del mes, presentable y guardado como receta** — Qué lleva un reporte que sí se lee: una página con las cifras del mes contra el mes pasado, 3 hallazgos y 3 acciones. Pasar del Excel a un PDF, a un Excel o a un PowerPoint con Claude. Que cada cifra diga de qué celda sale y se compare contra el Excel antes de entregar. Guardarlo como skill para que salga igual cada mes.
+  - Te llevas: tu reporte del mes y tu skill de reporte guardado.
+- **R.2 Que lo abra sin instalar nada** — Compartir el PDF o la hoja en Drive con «cualquier persona con el enlace» y abrir el enlace en una ventana de incógnito para comprobar que funciona. Un archivo por mes, siempre con el mismo formato de nombre. Por qué no mandar un artifact de Claude: quien no tiene cuenta de Claude no lo puede abrir, aunque tenga el enlace.
   - Te llevas: el enlace de tu reporte, abierto por alguien sin cuenta.
-- **R.3 Entrega 3: dinámica** — Tus datos en Google Sheets alimentan un tablero que se actualiza solo y le llega al dueño por correo. Una tarea programada vuelve a generar el reporte cada mes.
-  - Te llevas: tu tablero vivo y tu tarea programada corriendo.
-- **R.4 Por WhatsApp (opcional)** — Por qué no basta la app y hace falta la plataforma de WhatsApp Business, lo que pide Meta y cómo programarlo con Claude Code.
-  - Te llevas: tu reporte llegando por WhatsApp a un número de prueba.
-- **R.5 Que no se caiga** — Cinco revisiones antes de soltarlo: cuadra contra el Excel, la fecha de corte es la correcta, está escrito quién lo revisa y cada cuándo, está escrito qué pasa si falla y hay bitácora.
-  - Te llevas: tus cinco revisiones por escrito.
+- **R.3 Que llegue solo** — Una tarea programada de Claude que corre tu skill cada mes: cuándo corre en la nube y cuándo necesita tu computadora prendida. Que Claude le mande el correo al dueño con su conector de Gmail, que por default te pide aprobación antes de mandarlo. Las cinco revisiones antes de dejarlo correr solo: que cuadre contra el Excel, que la fecha de corte sea la correcta, que esté escrito quién lo revisa y cada cuándo, que esté escrito qué hacer si falla y que haya bitácora.
+  - Te llevas: tu tarea programada corriendo y tus cinco revisiones por escrito.
 
 ### Tu herramienta correcta y el Stack de los Grandes
 
@@ -389,12 +380,11 @@ Con Claude Code, la IA trabaja dentro de una carpeta con permisos claros y revis
 
 **Al terminar tienes:** tu setup: qué herramienta para qué tarea y qué no subes.
 
-- **T.1 Por caso de uso, no por marca** — Qué usar para analizar un Excel o un estado financiero, redactar, buscar datos con fuentes, leer muchos documentos o trabajar dentro de tu hoja. Cómo comparar modelos con una fuente que se actualiza cada mes.
+- **T.1 Por caso de uso, no por marca** — Analizar un Excel o un estado financiero: una IA que ejecute código y te devuelva el archivo. Buscar datos con fuentes: la investigación profunda o Perplexity. Leer muchos documentos: los Proyectos o Gemini Notebook, que antes se llamaba NotebookLM. Trabajar dentro de tu hoja: Claude para Excel y Google Workspace, ChatGPT para Excel y Sheets, Gemini en Sheets o Copilot en Excel. Lo que se repite cada mes: las tareas programadas.
   - Te llevas: tus 5 tareas más repetidas, con la herramienta para cada una.
-- **T.2 ¿Comprar o construir?** — Si es una regla que siempre es igual, cómprala o resuélvela con una fórmula; si es tu criterio, constrúyelo. Tres preguntas para el que te vende IA.
-  - Te llevas: tu decisión de comprar o construir, y por qué.
-- **T.3 Sin Office, y PDF contra Excel** — Excel para la web, Google Sheets y LibreOffice, y lo que Excel para la web no hace. Excel siempre que se pueda; el PDF, solo para leer.
+- **T.2 Sin Office, y PDF contra Excel** — Las opciones sin Office (Excel para la web, Google Sheets y LibreOffice) y lo que no hace Excel para la web: macros, Power Pivot y conexiones externas. Claude y ChatGPT para Excel funcionan en Excel para la web; Gemini necesita el archivo en Sheets. Excel siempre que se pueda; el PDF, solo para leer.
   - Te llevas: tu setup completo.
+- **T.3 El stack de las empresas tecnológicas para digitalizarse** — Qué usan en cada parte del trabajo: para comunicarse, Slack; para documentar, Notion; para organizar proyectos, ClickUp o Jira; para atender clientes, un CRM como HubSpot; para conectar herramientas, n8n, Zapier o Make; para guardar datos, Airtable o Supabase; y la IA (Claude, ChatGPT o Gemini) conectada a todo eso. Por qué conectan sus herramientas en lugar de nada más juntarlas, y con qué pieza empezar en tu empresa.
 
 ## Lo que recibes, además de los videos
 
@@ -428,6 +418,6 @@ Ha creado productos de pagos, contabilidad, nómina, fiscales, transferencias in
 
 **¿Me sirve si uso ChatGPT o Gemini?** Sí. Los prompts de la Biblioteca funcionan en Claude, ChatGPT o Gemini, y Tu herramienta correcta te dice cuál conviene para cada tarea. El sistema del Bootcamp se monta en Claude.
 
-**¿Y si no tengo Office?** No lo necesitas. Excel para la web, Google Sheets y LibreOffice te sirven; en la lección T.3 ves qué te da cada uno.
+**¿Y si no tengo Office?** No lo necesitas. Excel para la web, Google Sheets y LibreOffice te sirven; en la lección T.2 ves qué te da cada uno.
 
 **¿Me sirve si no soy de finanzas?** Entenderás de finanzas aunque no sepas de finanzas con la metodología de Jorge Sierra Padre. IA de 0 a 100 y Tu herramienta correcta sirven para cualquier trabajo. El Bootcamp se aplica a finanzas, pero al final corres el método en cualquier otro proceso o producto de tu empresa.

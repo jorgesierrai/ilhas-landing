@@ -40,7 +40,7 @@ Aparte del hub vive también **`/temario`** (16 oct 2026): el temario completo d
 
 ## Estado del repositorio
 
-*Actualizado: 16 oct 2026 (iteración 22: `/temario` en el #28 y el #27 de `/webinar/`, en `main` y verificados en producción; y el botón «Estoy interesado», en el #30).*
+*Actualizado: 7 dic 2026 (`/temario`: Análisis de datos y los dos bonos en su versión final, en `main` por el PR #35).*
 
 > **Este bloque se actualiza en cada iteración, no al final.** Es lo primero que
 > lee una sesión nueva; si miente, la sesión construye sobre una foto vieja. Lo
@@ -63,6 +63,31 @@ Aparte del hub vive también **`/temario`** (16 oct 2026): el temario completo d
 > mitad `img` de `.enlace__icono svg, .enlace__icono img`, y la página sí las
 > necesita. Reconstruir un `<style>` desde la referencia las borra en silencio.
 
+- **temario: Análisis de datos y los dos bonos en su versión final** (5 dic
+  2026, rama `temario-datos-bonos`, **PR #35**, en `main` desde el 7 dic). Jorge pegó en el chat la
+  versión final de los tres; no hay archivo de origen en el disco. Análisis
+  de datos pasa de 9 a **8 lecciones**: sale la 1.2 «Cómo se mide bien», la
+  2.2 ahora es «Tu base en Airtable», y la 1.1 y la 3.2 vuelven a cambiar de
+  título. El bono de reportes se llama **«Reportes y Automatizaciones»** (ya
+  no «Reporte en minutos») y va de la **R.1 a la R.3**: la R.0 se fundió en
+  la R.1, las cinco revisiones pasaron a la R.3, y **WhatsApp y Data Studio
+  salieron**, también de la tabla y de «Al terminar, tienes». En Tu
+  herramienta correcta sale «¿Comprar o construir?», «Sin Office» pasa a la
+  **T.2** (la pregunta frecuente de Office ya manda ahí) y el stack entra
+  como **T.3**. Hoy: **8 cursos · 88 lecciones**. Lo que la versión de Jorge
+  traía con precios no se publicó tal cual: «plan gratis» salió, «pagar
+  Power BI» quedó «Cuándo sí conviene Power BI», «opciones gratis» quedó
+  «Las opciones sin Office» y «el costo» del filtro de Ilhas quedó «el
+  gasto». Su versión no trae «Te llevas»: se dejaron los de antes donde
+  siguen aplicando, y la 2.2 y la T.3 van sin él. La 2.2, la T.3 y el correo
+  por Gmail de la R.3 venían marcados como «sugerencia»; Jorge dio todo por
+  final. ⚠️ **La frase de entrada decía «Siete cursos» desde el 9 nov**: se
+  agregó el octavo curso y nadie la cambió. Sale tres veces —la entrada, la
+  descripción para buscadores y la de redes— y ya dice «Ocho». **Si cambia
+  el número de cursos, cambia esa frase.** ⚠️ Anclas que ya no existen:
+  `#reporte-r0`, `#reporte-r4`, `#reporte-r5` y `#datos-1-2`; y
+  `#herramienta-t2`, `#herramienta-t3` y `#datos-2-2` ahora llevan a otra
+  lección.
 - **temario: los tres cursos principales como quedaron en Skool** (9 nov 2026,
   rama `temario-skool`): Masterclass 31 lecciones en 9 módulos (ya con `###`
   por módulo, como los demás cursos), Bootcamp 13, IA de 0 a 100 24 (bienvenida
@@ -73,7 +98,7 @@ Aparte del hub vive también **`/temario`** (16 oct 2026): el temario completo d
   de 0 a 100. Su texto sale de `Ilhas-academy-cursos/IA de 0 a 100/
   IA-de-0-a-100-textos-Skool.md` (§ Nivel 5, 21 oct) con el orden y los
   títulos de Skool: la 5.6 «Enterprise y equipos» ya no está y «Construir con
-  Claude» se llama «Programar con Claude». Hoy: **8 cursos · 92 lecciones**.
+  Claude» se llama «Programar con Claude». Ese día quedó en **8 cursos · 92 lecciones**.
   En Análisis de datos sólo cambiaron dos títulos (1.1 y 3.2), sacados de una
   captura de Skool. La
   fuente fue `Cierre-de-Materiales/fuentes/Skool-textos-5nov.md` y los
@@ -84,7 +109,7 @@ Aparte del hub vive también **`/temario`** (16 oct 2026): el temario completo d
   siguiente rama sale de `main`. ⚠️ Se publicó con las frases del temario que
   no cuadran (ver «Lo que sigue abierto»): se arreglan en el doc maestro y se
   reexporta, no en el código.
-- **Ya no queda ningún PR abierto.** El **#27 · `webinar-redirect-diagonal`**
+- **Ya no queda ningún PR abierto** (7 dic 2026, tras el #35). El **#27 · `webinar-redirect-diagonal`**
   entró a `main` el 16 oct 2026: el `source` del redirect pasó a
   `/webinar{/}?`. **Verificado en producción ese día:** `/webinar` y
   `/webinar/` responden 307 a `eventos.ilhas.ai/registro` —la lista de espera
@@ -271,7 +296,7 @@ lleva también `og:image`). La prueba tras cada build:
     curso («Cómo trabajas», «Antes de empezar», «Al terminar tienes» y las 5
     fases del Bootcamp) vive en un **«Sobre este curso» cerrado**. Todo va en
     UNA columna centrada de 46 rem, también en escritorio. La entrada se quedó
-    en kicker, título, frase y «8 cursos · 92 lecciones»: las tres frases de
+    en kicker, título, frase y «8 cursos · 88 lecciones»: las tres frases de
     introducción y la nota de los niveles avanzados ya no se pintan (siguen en
     el doc). «Lo que recibes» pasó de rejilla de tarjetas a lista. **No le
     vuelvas a meter tarjetas, cajas ni texto abierto al temario**: si algo es
@@ -294,7 +319,7 @@ lleva también `og:image`). La prueba tras cada build:
     MISMO parser que la página. Acepta otra ruta para probar una exportación
     antes de reemplazar la buena: `npm run temario -- ~/Downloads/temario.md`.
   - **El total de lecciones no está escrito en ningún lado**: sale del
-    encabezado del archivo (hoy «8 cursos · 92 lecciones»; el brief viejo
+    encabezado del archivo (hoy «8 cursos · 88 lecciones»; el brief viejo
     decía 108 y Jorge lo cambió el mismo 16 oct al quitar una lección).
   - **Los ids de los cursos salen de una palabra clave, no del nombre**
     (`IDS_CURSO` en `temario.ts`): `#masterclass`, `#bootcamp`, `#ia`,
@@ -504,7 +529,7 @@ lleva también `og:image`). La prueba tras cada build:
 
 | Tema | Qué falta |
 |---|---|
-| **`/temario` · lo que no cuadró en el temario** | Se publicó tal cual y **no se arregló adivinando** (brief, § 1). Se corrige en el doc maestro y se reexporta: ① **«¡Dudas de Supabase!»** al final de la lección 4.2 de Análisis de datos se lee como nota interna — sale publicada si no se quita; ② la misma 4.2 dice «Data Studio», que hoy se llama Looker Studio; ③ el módulo 6 de la Masterclass dice «qué te dice cada una» sin decir cada una de qué; ④ la descripción de R.0 («no importa que hasta mano haya información queda muy bien hecho…») está cortada; ⑤ I.1 («lo que te cuesta valor, no necesariamente en tiempo…») y la fase I de la tabla de fases se leen cortadas; ⑥ el perfil «Dueños de negocio» cierra con «para eficientizar que realmente muevan la aguja»; ⑦ «dueño de negocio» sale en el perfil de profesionales **y** como perfil propio — ⑥ y ⑦ ya **no se publican** («Para quién es» salió de la página), pero siguen en el doc; ⑧ el «94% de las hojas de cálculo tenía errores» (Análisis 2.2) no dice de qué estudio sale; ⑨ «¿De IA cuáles también?» en Tu herramienta correcta |
+| **`/temario` · lo que no cuadró en el temario** | Se publicó tal cual y **no se arregló adivinando** (brief, § 1). Se corrige en el doc maestro, o en la versión que Jorge mande, y se reexporta. **Siguen abiertos:** ⑤ la fase I de la tabla de fases del Bootcamp se lee cortada («…no necesariamente es la que te quita más tiempo y dónde se te está yendo el dinero»); ⑥ el perfil «Dueños de negocio» cierra con «para eficientizar que realmente muevan la aguja»; ⑦ «dueño de negocio» sale en el perfil de profesionales **y** como perfil propio — ⑥ y ⑦ ya **no se publican** («Para quién es» salió de la página), pero siguen en el doc; ⑨ «¿De IA cuáles también?» en Tu herramienta correcta; ⑩ «Lo que recibes» sigue prometiendo la ficha y el diccionario de indicadores y el semáforo de tu base, que eran de la 1.2 y la 2.2 que salieron el 5 dic: falta que Jorge diga si esas plantillas se siguen entregando; ⑪ Tu herramienta correcta promete «qué no subir» en la tabla y en su «Al terminar», y ninguna de sus tres lecciones lo dice así (la T.2 habla de PDF contra Excel). **Ya se cerraron:** ① «¡Dudas de Supabase!», ② «Data Studio», ④ la R.0 cortada y ⑧ el 94% sin fuente, con la versión final del 5 dic; ③ y la parte de la I.1 de ⑤, con la actualización de Skool del 9 nov. |
 | **«Bootcamp» y «Skool» en `/temario`** | `docs/00-INDEX.md` dice que la palabra «bootcamp» no se escribe (25 ago 2026) y que el sitio no nombra la plataforma de entrega. El temario del 16 oct trae **«Bootcamp Ilhas»** como nombre de curso y **«Comunidad en Skool»**, y `/temario` lo publica tal cual porque el brief manda presentarlo sin editarlo. Falta que Jorge confirme las dos decisiones; si sí, se cierran esas líneas del INDEX |
 | **«+1,000 MDP/mes» en la tarjeta de Jorge en `/temario`** | Es su atribución de siempre (sale de `MAESTROS`), no un costo. Pero el brief dice «ni montos de dinero»: si eso alcanza a las credenciales, se filtra sólo en `/temario`, sin tocar `/finanzas` |
 | **El punto huérfano del titular del home** | Desde que el titular es «…con agentes de IA.» (5 sep 2026), **a ≥1200 px el punto final cae solo en su propio renglón**. Medido: a 1440 el `<h1>` pasó de 4 a 5 renglones y el punto queda en `left=198`, al margen. A 390 y 768 se lee bien. Es la costura entre el `<span class="text-gradient">` —que es `inline-block` por el `background-clip:text`— y el punto que va fuera. **No se tocó: la decisión es de Jorge.** El arreglo es envolver span y punto en un `white-space:nowrap`, no cambiar el copy |
